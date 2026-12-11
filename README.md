@@ -27,7 +27,7 @@ Chat with your PDFs using **Retrieval-Augmented Generation**. Upload a document,
 ## 🗂️ Project structure
 
 ```
-Basic RAG/
+/
 ├── rag-be/          # FastAPI backend
 │   ├── index.py
 │   ├── chat.py
