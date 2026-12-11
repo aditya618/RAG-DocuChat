@@ -13,7 +13,7 @@ Chat with your PDFs using **Retrieval-Augmented Generation**. Upload a document,
 
 ---
 
-## 🏆 Highlights (interview-ready)
+## 🏆 Highlights
 
 - 🧠 End-to-end **RAG pipeline** (ingest → embed → retrieve → generate)
 - ⚡ **FastAPI** backend with clean `/upload`, `/chat`, `/health` APIs
